@@ -144,3 +144,20 @@
     }
   });
 })();
+
+
+const EMAILJS_PUBLIC_KEY = 'hn1wryvocJ6vrCli8';
+const EMAILJS_SERVICE_ID = 'service_vymshcu';
+const EMAILJS_TEMPLATE_ID = 'template_6za039d';
+
+emailjs.init({
+    publicKey: EMAILJS_PUBLIC_KEY
+});
+
+// Send Email
+emailjs.sendForm(
+    EMAILJS_SERVICE_ID,
+    EMAILJS_TEMPLATE_ID,
+    form
+);
+
